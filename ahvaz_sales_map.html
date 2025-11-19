@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c6dba35e1cd37f2c7819ed8c3426a5e0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c6dba35e1cd37f2c7819ed8c3426a5e0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c6dba35e1cd37f2c7819ed8c3426a5e0 = L.map(
+                "map_c6dba35e1cd37f2c7819ed8c3426a5e0",
+                {
+                    center: [31.32, 48.66],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3aa9a92e6947e172a275c9ed8dafb088 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3aa9a92e6947e172a275c9ed8dafb088.addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var marker_f17e98c09b9d4159f0d37467e27045b4 = L.marker(
+                [31.30851135767224, 48.648989252767116],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_46b8b4d2bdeb82f54903de33bd1853bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a88734e670033603bf27bd89ab9ea50e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b3339a480c3142736f403dd1e39fb4b = $(`<div id="html_7b3339a480c3142736f403dd1e39fb4b" style="width: 100.0%; height: 100.0%;">High Value Customer: $948.0</div>`)[0];
+                popup_a88734e670033603bf27bd89ab9ea50e.setContent(html_7b3339a480c3142736f403dd1e39fb4b);
+            
+        
+
+        marker_f17e98c09b9d4159f0d37467e27045b4.bindPopup(popup_a88734e670033603bf27bd89ab9ea50e)
+        ;
+
+        
+    
+    
+                marker_f17e98c09b9d4159f0d37467e27045b4.setIcon(icon_46b8b4d2bdeb82f54903de33bd1853bb);
+            
+    
+            var marker_24d1ff7975797851dcc99898373d10e8 = L.marker(
+                [31.316916331563732, 48.692316790544936],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_cdf6c59f9a7604fbe23e8b98525150b1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d1fd1857b0ee547b005d1420d1091b62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3842e918a41b8c72d29e8eb2cc603f98 = $(`<div id="html_3842e918a41b8c72d29e8eb2cc603f98" style="width: 100.0%; height: 100.0%;">High Value Customer: $906.0</div>`)[0];
+                popup_d1fd1857b0ee547b005d1420d1091b62.setContent(html_3842e918a41b8c72d29e8eb2cc603f98);
+            
+        
+
+        marker_24d1ff7975797851dcc99898373d10e8.bindPopup(popup_d1fd1857b0ee547b005d1420d1091b62)
+        ;
+
+        
+    
+    
+                marker_24d1ff7975797851dcc99898373d10e8.setIcon(icon_cdf6c59f9a7604fbe23e8b98525150b1);
+            
+    
+            var marker_6acfd2999f91bb96c4c8d48638b5256f = L.marker(
+                [31.34750666191286, 48.655688574887456],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_749ab3d850ef1af4b5810a3c44d536ed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc855eefde2bcd68b8771daa91f4759e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cdf9680ea6b71510ffb380e56eea3dc0 = $(`<div id="html_cdf9680ea6b71510ffb380e56eea3dc0" style="width: 100.0%; height: 100.0%;">High Value Customer: $808.0</div>`)[0];
+                popup_cc855eefde2bcd68b8771daa91f4759e.setContent(html_cdf9680ea6b71510ffb380e56eea3dc0);
+            
+        
+
+        marker_6acfd2999f91bb96c4c8d48638b5256f.bindPopup(popup_cc855eefde2bcd68b8771daa91f4759e)
+        ;
+
+        
+    
+    
+                marker_6acfd2999f91bb96c4c8d48638b5256f.setIcon(icon_749ab3d850ef1af4b5810a3c44d536ed);
+            
+    
+            var marker_caa81bde874dde44106144c4749e44e1 = L.marker(
+                [31.33555315439734, 48.61550012870654],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_1bd22320a771590914fb691c2aceb2d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa0a9552d2420da2dbf9472c621b96eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40b132d57e95c28ec1754beba2fbae3c = $(`<div id="html_40b132d57e95c28ec1754beba2fbae3c" style="width: 100.0%; height: 100.0%;">High Value Customer: $996.0</div>`)[0];
+                popup_aa0a9552d2420da2dbf9472c621b96eb.setContent(html_40b132d57e95c28ec1754beba2fbae3c);
+            
+        
+
+        marker_caa81bde874dde44106144c4749e44e1.bindPopup(popup_aa0a9552d2420da2dbf9472c621b96eb)
+        ;
+
+        
+    
+    
+                marker_caa81bde874dde44106144c4749e44e1.setIcon(icon_1bd22320a771590914fb691c2aceb2d0);
+            
+    
+            var marker_8248769656abe272fc23368a8742f2b9 = L.marker(
+                [31.313090407037922, 48.672631012809255],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_459b82a312da5be41ccf7db07c030839 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2fbb24333934baa1d7b06ece6b59ef2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c3b23178f45704780179cf3536c4758 = $(`<div id="html_7c3b23178f45704780179cf3536c4758" style="width: 100.0%; height: 100.0%;">High Value Customer: $831.0</div>`)[0];
+                popup_f2fbb24333934baa1d7b06ece6b59ef2.setContent(html_7c3b23178f45704780179cf3536c4758);
+            
+        
+
+        marker_8248769656abe272fc23368a8742f2b9.bindPopup(popup_f2fbb24333934baa1d7b06ece6b59ef2)
+        ;
+
+        
+    
+    
+                marker_8248769656abe272fc23368a8742f2b9.setIcon(icon_459b82a312da5be41ccf7db07c030839);
+            
+    
+            var marker_e20fa66c02b8ec40f90e64d9dd8a2932 = L.marker(
+                [31.320927122888335, 48.67856170105625],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_f65621a25eaff6ae78f60ed066fac45d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_003800157d51a0e5462eb9384c955a21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b10944e7de5bdda93254518172894096 = $(`<div id="html_b10944e7de5bdda93254518172894096" style="width: 100.0%; height: 100.0%;">High Value Customer: $917.0</div>`)[0];
+                popup_003800157d51a0e5462eb9384c955a21.setContent(html_b10944e7de5bdda93254518172894096);
+            
+        
+
+        marker_e20fa66c02b8ec40f90e64d9dd8a2932.bindPopup(popup_003800157d51a0e5462eb9384c955a21)
+        ;
+
+        
+    
+    
+                marker_e20fa66c02b8ec40f90e64d9dd8a2932.setIcon(icon_f65621a25eaff6ae78f60ed066fac45d);
+            
+    
+            var marker_5875bdf82fa4bb7466c75da7fbb22ef6 = L.marker(
+                [31.325504846530965, 48.622680497002],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_9af9217c3b5506288e9df4d074b660d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f03d4ffe951a8e67c0d2ad74a7aefe9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4bff47f1cb5954ec3a9287102477d493 = $(`<div id="html_4bff47f1cb5954ec3a9287102477d493" style="width: 100.0%; height: 100.0%;">High Value Customer: $966.0</div>`)[0];
+                popup_f03d4ffe951a8e67c0d2ad74a7aefe9e.setContent(html_4bff47f1cb5954ec3a9287102477d493);
+            
+        
+
+        marker_5875bdf82fa4bb7466c75da7fbb22ef6.bindPopup(popup_f03d4ffe951a8e67c0d2ad74a7aefe9e)
+        ;
+
+        
+    
+    
+                marker_5875bdf82fa4bb7466c75da7fbb22ef6.setIcon(icon_9af9217c3b5506288e9df4d074b660d0);
+            
+    
+            var marker_3f654a5bf94d862f4f217fad28b4a670 = L.marker(
+                [31.33214405582487, 48.63943321193577],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_8f72e27f9fb34e8967b09958cdc3546d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c21232856d2a284e0720ec97166ba5ef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57c715d5bfdfe28d90e805b6c08f63bc = $(`<div id="html_57c715d5bfdfe28d90e805b6c08f63bc" style="width: 100.0%; height: 100.0%;">High Value Customer: $810.0</div>`)[0];
+                popup_c21232856d2a284e0720ec97166ba5ef.setContent(html_57c715d5bfdfe28d90e805b6c08f63bc);
+            
+        
+
+        marker_3f654a5bf94d862f4f217fad28b4a670.bindPopup(popup_c21232856d2a284e0720ec97166ba5ef)
+        ;
+
+        
+    
+    
+                marker_3f654a5bf94d862f4f217fad28b4a670.setIcon(icon_8f72e27f9fb34e8967b09958cdc3546d);
+            
+    
+            var marker_40118f1cea00205d9c018a0843abb356 = L.marker(
+                [31.35366184301854, 48.65886033424435],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_f1efebc90057d52e7ab8d7809926f196 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_286ff484a8ab05e6aabaaa9548f91805 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_323471c2cd729be913b922efe97e8de7 = $(`<div id="html_323471c2cd729be913b922efe97e8de7" style="width: 100.0%; height: 100.0%;">High Value Customer: $849.0</div>`)[0];
+                popup_286ff484a8ab05e6aabaaa9548f91805.setContent(html_323471c2cd729be913b922efe97e8de7);
+            
+        
+
+        marker_40118f1cea00205d9c018a0843abb356.bindPopup(popup_286ff484a8ab05e6aabaaa9548f91805)
+        ;
+
+        
+    
+    
+                marker_40118f1cea00205d9c018a0843abb356.setIcon(icon_f1efebc90057d52e7ab8d7809926f196);
+            
+    
+            var marker_87bc9aa75c7aa14c581da8a8b99d2bb7 = L.marker(
+                [31.353248681652396, 48.6249599788866],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_1d20b92317d7787ad7e8910b7a564723 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea24dd5e127b390cc9c37809d4300e3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a1710c4c6f7801132eeb5009e73cc62 = $(`<div id="html_5a1710c4c6f7801132eeb5009e73cc62" style="width: 100.0%; height: 100.0%;">High Value Customer: $929.0</div>`)[0];
+                popup_ea24dd5e127b390cc9c37809d4300e3b.setContent(html_5a1710c4c6f7801132eeb5009e73cc62);
+            
+        
+
+        marker_87bc9aa75c7aa14c581da8a8b99d2bb7.bindPopup(popup_ea24dd5e127b390cc9c37809d4300e3b)
+        ;
+
+        
+    
+    
+                marker_87bc9aa75c7aa14c581da8a8b99d2bb7.setIcon(icon_1d20b92317d7787ad7e8910b7a564723);
+            
+    
+            var marker_04334f637b42d27bb03462ce4ddad35c = L.marker(
+                [31.345703673062435, 48.68650836965914],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_cf3fa3257dbfbd4a073c841c23400a63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7041613b138af7883014d42777e9b943 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc16ce88a9775f3b204e1ceb2d221c1d = $(`<div id="html_bc16ce88a9775f3b204e1ceb2d221c1d" style="width: 100.0%; height: 100.0%;">High Value Customer: $838.0</div>`)[0];
+                popup_7041613b138af7883014d42777e9b943.setContent(html_bc16ce88a9775f3b204e1ceb2d221c1d);
+            
+        
+
+        marker_04334f637b42d27bb03462ce4ddad35c.bindPopup(popup_7041613b138af7883014d42777e9b943)
+        ;
+
+        
+    
+    
+                marker_04334f637b42d27bb03462ce4ddad35c.setIcon(icon_cf3fa3257dbfbd4a073c841c23400a63);
+            
+    
+            var marker_a26fcc7584c36e51e30010c88a14ba89 = L.marker(
+                [31.32466436136327, 48.65515531657203],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_69739e3e5f2c950d852239a0ad7e2b83 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_75e833bf6ba4c1a15c96500173ccf81d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80fb6bc780abbaf5e8eebce3b76167a7 = $(`<div id="html_80fb6bc780abbaf5e8eebce3b76167a7" style="width: 100.0%; height: 100.0%;">High Value Customer: $869.0</div>`)[0];
+                popup_75e833bf6ba4c1a15c96500173ccf81d.setContent(html_80fb6bc780abbaf5e8eebce3b76167a7);
+            
+        
+
+        marker_a26fcc7584c36e51e30010c88a14ba89.bindPopup(popup_75e833bf6ba4c1a15c96500173ccf81d)
+        ;
+
+        
+    
+    
+                marker_a26fcc7584c36e51e30010c88a14ba89.setIcon(icon_69739e3e5f2c950d852239a0ad7e2b83);
+            
+    
+            var marker_52496f6f60d19b424fc6c9d49ee1cf4a = L.marker(
+                [31.327730757183755, 48.66411641158323],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_ecbcffc66d8224fb5dc32c4bf5f1d7db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56c7be51d31e4fcbd807e8915c9d2f57 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f31a2b92836b07c3bb2d85bb6028281b = $(`<div id="html_f31a2b92836b07c3bb2d85bb6028281b" style="width: 100.0%; height: 100.0%;">High Value Customer: $825.0</div>`)[0];
+                popup_56c7be51d31e4fcbd807e8915c9d2f57.setContent(html_f31a2b92836b07c3bb2d85bb6028281b);
+            
+        
+
+        marker_52496f6f60d19b424fc6c9d49ee1cf4a.bindPopup(popup_56c7be51d31e4fcbd807e8915c9d2f57)
+        ;
+
+        
+    
+    
+                marker_52496f6f60d19b424fc6c9d49ee1cf4a.setIcon(icon_ecbcffc66d8224fb5dc32c4bf5f1d7db);
+            
+    
+            var marker_23013975b4d5505131098ad459a64eab = L.marker(
+                [31.31858781939983, 48.636555135094476],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_61ff030bc41765f8d36cb44d449c6b38 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2999691ac7e667a8859b6555ed2aea14 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d883d1bb78366bdaa5023fcddf4c3c4 = $(`<div id="html_3d883d1bb78366bdaa5023fcddf4c3c4" style="width: 100.0%; height: 100.0%;">High Value Customer: $944.0</div>`)[0];
+                popup_2999691ac7e667a8859b6555ed2aea14.setContent(html_3d883d1bb78366bdaa5023fcddf4c3c4);
+            
+        
+
+        marker_23013975b4d5505131098ad459a64eab.bindPopup(popup_2999691ac7e667a8859b6555ed2aea14)
+        ;
+
+        
+    
+    
+                marker_23013975b4d5505131098ad459a64eab.setIcon(icon_61ff030bc41765f8d36cb44d449c6b38);
+            
+    
+            var marker_72306e811170b63b31a318dacc083d99 = L.marker(
+                [31.298160750798967, 48.6523254872952],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_4473a61323f3ef3348b5ac8afce9cb84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_75052c2f7e98d1f56f77ba7800df97d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b597d0f510002614bb67e62d8c349c5 = $(`<div id="html_0b597d0f510002614bb67e62d8c349c5" style="width: 100.0%; height: 100.0%;">High Value Customer: $829.0</div>`)[0];
+                popup_75052c2f7e98d1f56f77ba7800df97d6.setContent(html_0b597d0f510002614bb67e62d8c349c5);
+            
+        
+
+        marker_72306e811170b63b31a318dacc083d99.bindPopup(popup_75052c2f7e98d1f56f77ba7800df97d6)
+        ;
+
+        
+    
+    
+                marker_72306e811170b63b31a318dacc083d99.setIcon(icon_4473a61323f3ef3348b5ac8afce9cb84);
+            
+    
+            var marker_b91760372a1ce9a6205e20720a646c80 = L.marker(
+                [31.28395036835642, 48.652633196318085],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_1a62d9e533770297c2fe69d64a5bb3d3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_328425ce087b8045151d67d88b717ae4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebeed9753433a51645fc422f0afae75e = $(`<div id="html_ebeed9753433a51645fc422f0afae75e" style="width: 100.0%; height: 100.0%;">High Value Customer: $850.0</div>`)[0];
+                popup_328425ce087b8045151d67d88b717ae4.setContent(html_ebeed9753433a51645fc422f0afae75e);
+            
+        
+
+        marker_b91760372a1ce9a6205e20720a646c80.bindPopup(popup_328425ce087b8045151d67d88b717ae4)
+        ;
+
+        
+    
+    
+                marker_b91760372a1ce9a6205e20720a646c80.setIcon(icon_1a62d9e533770297c2fe69d64a5bb3d3);
+            
+    
+            var marker_bc153ec75d7eeeeab75204ae0b0e1a54 = L.marker(
+                [31.298160158864583, 48.67090596993686],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_bd919b49f0ed15a5a09b82e375e84c01 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3c6cc916bad6c91dc67365e1e409f40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1eb6c60f74563f5bdaee6a78e5823368 = $(`<div id="html_1eb6c60f74563f5bdaee6a78e5823368" style="width: 100.0%; height: 100.0%;">High Value Customer: $835.0</div>`)[0];
+                popup_d3c6cc916bad6c91dc67365e1e409f40.setContent(html_1eb6c60f74563f5bdaee6a78e5823368);
+            
+        
+
+        marker_bc153ec75d7eeeeab75204ae0b0e1a54.bindPopup(popup_d3c6cc916bad6c91dc67365e1e409f40)
+        ;
+
+        
+    
+    
+                marker_bc153ec75d7eeeeab75204ae0b0e1a54.setIcon(icon_bd919b49f0ed15a5a09b82e375e84c01);
+            
+    
+            var marker_84d73d41df907cde219535548af5bc6a = L.marker(
+                [31.308959153622098, 48.64780881327914],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_2609ed7336f9cd84b0fbfa858dc4818c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78e36036fbcd18cbfb57e3c1a4d7e03c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e72734110f0c475ef9bb17ec7e12436a = $(`<div id="html_e72734110f0c475ef9bb17ec7e12436a" style="width: 100.0%; height: 100.0%;">High Value Customer: $998.0</div>`)[0];
+                popup_78e36036fbcd18cbfb57e3c1a4d7e03c.setContent(html_e72734110f0c475ef9bb17ec7e12436a);
+            
+        
+
+        marker_84d73d41df907cde219535548af5bc6a.bindPopup(popup_78e36036fbcd18cbfb57e3c1a4d7e03c)
+        ;
+
+        
+    
+    
+                marker_84d73d41df907cde219535548af5bc6a.setIcon(icon_2609ed7336f9cd84b0fbfa858dc4818c);
+            
+    
+            var marker_b913b222e5fde50307020ddacb0b2fbb = L.marker(
+                [31.292720683418633, 48.62687040630474],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_13c781d2d95f67928f9057b66d2973df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a4f12eaa1572dd6729c13ba97410d7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad1c0548e5a6e9e65cfd3a2f7a651091 = $(`<div id="html_ad1c0548e5a6e9e65cfd3a2f7a651091" style="width: 100.0%; height: 100.0%;">High Value Customer: $927.0</div>`)[0];
+                popup_4a4f12eaa1572dd6729c13ba97410d7b.setContent(html_ad1c0548e5a6e9e65cfd3a2f7a651091);
+            
+        
+
+        marker_b913b222e5fde50307020ddacb0b2fbb.bindPopup(popup_4a4f12eaa1572dd6729c13ba97410d7b)
+        ;
+
+        
+    
+    
+                marker_b913b222e5fde50307020ddacb0b2fbb.setIcon(icon_13c781d2d95f67928f9057b66d2973df);
+            
+    
+            var marker_bb1fa5f896fa67610031df56a5d36ee4 = L.marker(
+                [31.33467620319783, 48.671015466203436],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_a63576f4f414eee98d6abd4d1e0e1035 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03c1158c0aa2f969f67ef8d1b0ea3278 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ea98c7db4ca739f4fd6e58a263a3fd3 = $(`<div id="html_8ea98c7db4ca739f4fd6e58a263a3fd3" style="width: 100.0%; height: 100.0%;">High Value Customer: $931.0</div>`)[0];
+                popup_03c1158c0aa2f969f67ef8d1b0ea3278.setContent(html_8ea98c7db4ca739f4fd6e58a263a3fd3);
+            
+        
+
+        marker_bb1fa5f896fa67610031df56a5d36ee4.bindPopup(popup_03c1158c0aa2f969f67ef8d1b0ea3278)
+        ;
+
+        
+    
+    
+                marker_bb1fa5f896fa67610031df56a5d36ee4.setIcon(icon_a63576f4f414eee98d6abd4d1e0e1035);
+            
+    
+            var marker_4b0fb4b53aa3f163d2a322108ef720f7 = L.marker(
+                [31.33102485579278, 48.64909024251868],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_8f2104e20bece9b64e821b19f3f9ceda = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc1831eb4e7d852e510642240409996d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7def04a53a5633f8421d5bf9c051f2dc = $(`<div id="html_7def04a53a5633f8421d5bf9c051f2dc" style="width: 100.0%; height: 100.0%;">High Value Customer: $992.0</div>`)[0];
+                popup_fc1831eb4e7d852e510642240409996d.setContent(html_7def04a53a5633f8421d5bf9c051f2dc);
+            
+        
+
+        marker_4b0fb4b53aa3f163d2a322108ef720f7.bindPopup(popup_fc1831eb4e7d852e510642240409996d)
+        ;
+
+        
+    
+    
+                marker_4b0fb4b53aa3f163d2a322108ef720f7.setIcon(icon_8f2104e20bece9b64e821b19f3f9ceda);
+            
+    
+            var marker_363285e029f9d62bc8c7dc0c0e32e855 = L.marker(
+                [31.314355079184683, 48.66647950396205],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_b182334afb1d1f218237383092dab56b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f61950effc5993cf100defce6773b09d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e3257026ab8bce8a14f2c97de52978df = $(`<div id="html_e3257026ab8bce8a14f2c97de52978df" style="width: 100.0%; height: 100.0%;">High Value Customer: $845.0</div>`)[0];
+                popup_f61950effc5993cf100defce6773b09d.setContent(html_e3257026ab8bce8a14f2c97de52978df);
+            
+        
+
+        marker_363285e029f9d62bc8c7dc0c0e32e855.bindPopup(popup_f61950effc5993cf100defce6773b09d)
+        ;
+
+        
+    
+    
+                marker_363285e029f9d62bc8c7dc0c0e32e855.setIcon(icon_b182334afb1d1f218237383092dab56b);
+            
+    
+            var marker_7d704f0b301f208b794348125f65ce7f = L.marker(
+                [31.336495204749152, 48.62460300201132],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_86e04be94768fb218e68a2ac12a51c90 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_552c10010ebe1022c41471c31a2189b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e901211009996e37bd18a0025248babd = $(`<div id="html_e901211009996e37bd18a0025248babd" style="width: 100.0%; height: 100.0%;">High Value Customer: $990.0</div>`)[0];
+                popup_552c10010ebe1022c41471c31a2189b2.setContent(html_e901211009996e37bd18a0025248babd);
+            
+        
+
+        marker_7d704f0b301f208b794348125f65ce7f.bindPopup(popup_552c10010ebe1022c41471c31a2189b2)
+        ;
+
+        
+    
+    
+                marker_7d704f0b301f208b794348125f65ce7f.setIcon(icon_86e04be94768fb218e68a2ac12a51c90);
+            
+    
+            var marker_dfbdd5d926df19b990d88accfa3665eb = L.marker(
+                [31.324486481042197, 48.65224335949369],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_78f9b6c7ac0739ca1ea6f21b68233836 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a674521bd37a59c2d94ac803a58f418 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d986e3a4dfda7451621d7495a284b387 = $(`<div id="html_d986e3a4dfda7451621d7495a284b387" style="width: 100.0%; height: 100.0%;">High Value Customer: $959.0</div>`)[0];
+                popup_4a674521bd37a59c2d94ac803a58f418.setContent(html_d986e3a4dfda7451621d7495a284b387);
+            
+        
+
+        marker_dfbdd5d926df19b990d88accfa3665eb.bindPopup(popup_4a674521bd37a59c2d94ac803a58f418)
+        ;
+
+        
+    
+    
+                marker_dfbdd5d926df19b990d88accfa3665eb.setIcon(icon_78f9b6c7ac0739ca1ea6f21b68233836);
+            
+    
+            var marker_1769575576d10876f51913f561c17a46 = L.marker(
+                [31.33754218884952, 48.67813446290103],
+                {
+}
+            ).addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+    
+            var icon_2f3e04deee0ad4fa67e6f1ff613a3511 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88275e06804c94c6be85ef0479125343 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b1798d9e8ff5855971c306a48858cd3 = $(`<div id="html_4b1798d9e8ff5855971c306a48858cd3" style="width: 100.0%; height: 100.0%;">High Value Customer: $874.0</div>`)[0];
+                popup_88275e06804c94c6be85ef0479125343.setContent(html_4b1798d9e8ff5855971c306a48858cd3);
+            
+        
+
+        marker_1769575576d10876f51913f561c17a46.bindPopup(popup_88275e06804c94c6be85ef0479125343)
+        ;
+
+        
+    
+    
+                marker_1769575576d10876f51913f561c17a46.setIcon(icon_2f3e04deee0ad4fa67e6f1ff613a3511);
+            
+    
+            var heat_map_919bc4fa9cbccf1ca2d53d59d8e5a027 = L.heatLayer(
+                [[31.30851135767224, 48.648989252767116], [31.33993526628933, 48.65175620285318], [31.319364619745343, 48.66974558779626], [31.324922111289265, 48.67111321966756], [31.316916331563732, 48.692316790544936], [31.30900196469682, 48.64321198756315], [31.319398234112672, 48.66054955335446], [31.340948835259994, 48.63429547608672], [31.336464691465395, 48.66751063173603], [31.29814231182754, 48.6379886073925], [31.309070565186254, 48.64377365305984], [31.34750666191286, 48.655688574887456], [31.308328929604418, 48.67780401676379], [31.344075719378637, 48.663525069031735], [31.33555315439734, 48.61550012870654], [31.34589828750015, 48.67893256489371], [31.31429437170418, 48.64550315121139], [31.346717895044133, 48.662634002509726], [31.333447886023823, 48.68549622257989], [31.313090407037922, 48.672631012809255], [31.320927122888335, 48.67856170105625], [31.304861133499244, 48.66561016621415], [31.325504846530965, 48.622680497002], [31.33214405582487, 48.63943321193577], [31.275207970138307, 48.655411725923784], [31.329582674582664, 48.649334401441266], [31.333250111015165, 48.667817961039965], [31.30152832512351, 48.66840561504751], [31.35366184301854, 48.65886033424435], [31.321681555473283, 48.68577738800095], [31.353248681652396, 48.6249599788866], [31.345703673062435, 48.68650836965914], [31.33171438695231, 48.66056500823953], [31.30611305654429, 48.65333640921364], [31.330115435566654, 48.62110500629029], [31.316941085471896, 48.62458937543588], [31.33675129135509, 48.64088203003286], [31.320252987940076, 48.65698145233593], [31.336710572799383, 48.67503355575599], [31.286480197772008, 48.66349951505406], [31.31037568849858, 48.66147763014141], [31.32466436136327, 48.65515531657203], [31.336873907018337, 48.642188464680096], [31.322060518100294, 48.665259153074054], [31.333455099951692, 48.657463988506954], [31.309944759699963, 48.69022620130866], [31.327085614278403, 48.634426416190365], [31.325835625832717, 48.66798494975832], [31.33804457435017, 48.65297783592069], [31.327730757183755, 48.66411641158323], [31.333347082953665, 48.65057094949373], [31.328750383345643, 48.68947161701299], [31.30021981390118, 48.66411946461912], [31.34229758825562, 48.63726031876714], [31.322512269277926, 48.68483294604329], [31.316929993710943, 48.610226278433984], [31.32396094655227, 48.66432888397856], [31.332261916659622, 48.63346774890751], [31.34291704182107, 48.66065735608558], [31.31858781939983, 48.636555135094476], [31.298160750798967, 48.6523254872952], [31.312342679956807, 48.63334020753286], [31.334203780625348, 48.67385750089962], [31.28395036835642, 48.652633196318085], [31.320473203803996, 48.659389356133474], [31.336099074502926, 48.69515848370854], [31.298160158864583, 48.67090596993686], [31.301844330572578, 48.66353196579868], [31.334347119784233, 48.650686148066846], [31.308959153622098, 48.64780881327914], [31.292720683418633, 48.62687040630474], [31.306327483805344, 48.66760821519974], [31.328382891854513, 48.66316414199318], [31.329399344516563, 48.65329832667013], [31.340508305323777, 48.65007804832377], [31.33467620319783, 48.671015466203436], [31.33102485579278, 48.64909024251868], [31.335514207126998, 48.652211228584605], [31.315202133899113, 48.64750258550296], [31.34113985369886, 48.72846720461396], [31.29346522822126, 48.637622079332274], [31.29525959023198, 48.682021716104835], [31.343587999170936, 48.636639037850706], [31.302556743029943, 48.66504367697757], [31.313555133826757, 48.65441103154906], [31.297750192624257, 48.63769421762452], [31.314355079184683, 48.66647950396205], [31.336495204749152, 48.62460300201132], [31.32037620612348, 48.630024617757535], [31.314852491030024, 48.662686915140505], [31.32536485436638, 48.67755059560647], [31.281718208942507, 48.65849264245636], [31.324486481042197, 48.65224335949369], [31.318790479224837, 48.65474628716809], [31.33754218884952, 48.67813446290103], [31.302717364181547, 48.61439310051754], [31.326928192594597, 48.65610743500364], [31.348608433319626, 48.653229497942114], [31.33021578375016, 48.668927291883584], [31.305356001347153, 48.66889597564285]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 15,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_919bc4fa9cbccf1ca2d53d59d8e5a027.addTo(map_c6dba35e1cd37f2c7819ed8c3426a5e0);
+        
+</script>
+</html>
